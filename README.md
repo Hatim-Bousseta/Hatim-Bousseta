@@ -7,6 +7,6 @@
  
 Cybersecurity & Embedded Systems student @ ENSA Tetouan 🇲🇦 focused on:
 
-- 🔍 DFIR , SOC
-- 📟 Embedded systems & IoT security 
+- 🔍 DFIR , SOC , low-level stuff
+- 📟 Embedded systems . 
 
